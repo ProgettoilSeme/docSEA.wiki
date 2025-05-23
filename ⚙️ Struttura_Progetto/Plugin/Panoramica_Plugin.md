@@ -1,7 +1,7 @@
 # 🔌 Panoramica Plugin
 
 Il Plugin WordPress SEA, sviluppato da [Cooperativa Sociale ProgettoilSeme](https://www.progettoilseme.it/), è composto principalmente dall'API raccolta nella cartella gLib per rispondere alle esigenze interne di supporto ai servizi e all'amministrazione del progetto social-economy.
-### - sea-plugin
+ - sea-plugin
   - doc-md: contiene parte della documentazione interna generata con pandoc
   - gLib: libreria interna
     - Api: gestione impostazione del plugin
