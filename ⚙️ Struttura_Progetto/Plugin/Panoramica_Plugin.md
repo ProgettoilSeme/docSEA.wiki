@@ -8,7 +8,7 @@ Il Plugin WordPress SEA, sviluppato da [Cooperativa Sociale ProgettoilSeme](http
 │   ├── Api       # gestione impostazione del plugin
 │   │   └── Callbacks  # classi callback
 │   ├── Base      # classi di gestione basilari
-│   │   └── Int        # interfaccia servizi → tema
+│   │   └── Int   # interfaccia servizi → tema
 │   ├── Include   # funzioni di accesso ai servizi
 │   └── Pages     # classe di registrazione principale
 ├── languages     # traduzioni WP
@@ -33,11 +33,12 @@ Versione: `1.0.0`  
 Data primo di rilascio: `2025-04-30`
 Progetto: [social-economy](https://github.com/ProgettoilSeme/social-economy)
 
-## toDo - aggiornato al 22 maggio 2025
+## toDo - aggiornato a maggio 2025
 
-- [ ] ridirezione login: da rivedere, perché il comportamento non è quello atteso
-- [ ] da implementare anche per il prodotto la possibilità di aggiungere infinite sedi/indirizzi
-- [ ] 
+- [ ] ridirezione login: la ridirezione verso dal wp-login verso il nostro non funziona
+- [x] avanzamento di progetto: [gestione liste prodotti](https://github.com/ProgettoilSeme/social-economy/milestone/1)
+- [ ] avanzamento di progetto: [indirizzi multipli prodotto](https://github.com/ProgettoilSeme/social-economy/issues/30)
+- [ ] avanzamento di progetto: gestione link fornitore/prodotto (mapping)
 ### Servizi principali del plugin
 
 - Dashboard per l'attivazione dei servizi SEA
