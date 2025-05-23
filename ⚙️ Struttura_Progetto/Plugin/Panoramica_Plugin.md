@@ -1,20 +1,20 @@
 # 🔌 Panoramica Plugin
 
 Il Plugin WordPress SEA, sviluppato da [Cooperativa Sociale ProgettoilSeme](https://www.progettoilseme.it/), è composto principalmente dall'API raccolta nella cartella gLib per rispondere alle esigenze interne di supporto ai servizi e all'amministrazione del progetto social-economy.
- - sea-plugin
-  - doc-md: contiene parte della documentazione interna generata con pandoc
-  - gLib: libreria interna
-    - Api: gestione impostazione del plugin
-      - Callbacks: classi che raccolgono tutte le callback 
-    - Base: classi di gestione basilari
-      - Int: interfaccia che definisce l'accesso interno dei servizi esposti verso il tema
-    - Include: file con funzioni che forniscono un accesso ai servizi della libreria al tema
-    - Pages: contiene la classe di registrazione principale del plugin
-  - languages: contiene i file per la traduzione in standard WP 
-  - src
-    - scripts: contiene i JS richiamati dalle pagine di servizio amministrativo
-    - styles: contiene gli stili legati ai servizi delle pagine di amministrazione
-  - templates: contiene i sorgenti per la formattazione delle pagine di amministrazione
+### sea-plugin
+├── doc-md        # documentazione interna (Pandoc)
+├── gLib          # libreria interna
+│   ├── Api       # gestione impostazione del plugin
+│   │   └── Callbacks  # classi callback
+│   ├── Base      # classi di gestione basilari
+│   │   └── Int        # interfaccia servizi → tema
+│   ├── Include   # funzioni di accesso ai servizi
+│   └── Pages     # classe di registrazione principale
+├── languages     # traduzioni WP
+├── src
+│   ├── scripts   # JS per amministrazione
+│   └── styles    # CSS per amministrazione
+└── templates     # template delle pagine di amministrazione
 ## gLib
 
 gLib è una Libreria di classi PHP compatibili con la versione 8.3 o superiore che fornisce una serie di servizi completi di amministrazione interna, modulata da pagine apposite in formula "*standard*". 
