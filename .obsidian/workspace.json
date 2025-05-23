@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📦 Panoramica_Progetto.md",
+                "file": "⚙️ Struttura_Progetto/Plugin/Panoramica_Plugin.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📦 Panoramica_Progetto"
+              "title": "Panoramica_Plugin"
             }
           }
         ]
@@ -170,8 +170,10 @@
   },
   "active": "6ce0e0b85c8f750d",
   "lastOpenFiles": [
-    "🔧 Info_Documentazione.md",
+    "⚙️ Struttura_Progetto/Plugin/Aggiunta_Servizi.md",
+    "⚙️ Struttura_Progetto/Plugin/Panoramica_Plugin.md",
     "📦 Panoramica_Progetto.md",
+    "🔧 Info_Documentazione.md",
     "🧪 Test_e_Bugfix/Test_Manuali.md",
     "🧪 Test_e_Bugfix/Flow_Bugfix.md",
     "🧪 Test_e_Bugfix/Check_Procedure.md",
@@ -179,8 +181,6 @@
     "💻 Ambiente_Dev/DB_Tools.md",
     "💻 Ambiente_Dev/Setup_Ambiente.md",
     "💻 Ambiente_Dev/Git_Workflow.md",
-    "⚙️ Struttura_Progetto/Plugin/Scheletri_Esempio.md",
-    "⚙️ Struttura_Progetto/Plugin/Panoramica_Plugin.md",
-    "⚙️ Struttura_Progetto/Plugin/Aggiunta_Servizi.md"
+    "⚙️ Struttura_Progetto/Plugin/Scheletri_Esempio.md"
   ]
 }
