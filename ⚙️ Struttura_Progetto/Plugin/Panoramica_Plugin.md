@@ -1,7 +1,7 @@
 # 🔌 Panoramica Plugin
 
 Il Plugin WordPress SEA, sviluppato da [Cooperativa Sociale ProgettoilSeme](https://www.progettoilseme.it/), è composto principalmente dall'API raccolta nella cartella gLib per rispondere alle esigenze interne di supporto ai servizi e all'amministrazione del progetto social-economy.
-### sea-plugin
+### sea-plugin ```
 ├── doc-md        # documentazione interna (Pandoc)
 ├── gLib          # libreria interna
 │   ├── Api       # gestione impostazione del plugin
@@ -14,7 +14,8 @@ Il Plugin WordPress SEA, sviluppato da [Cooperativa Sociale ProgettoilSeme](http
 ├── src
 │   ├── scripts   # JS per amministrazione
 │   └── styles    # CSS per amministrazione
-└── templates     # template delle pagine di amministrazione
+└── templates     # template delle pagine di amministrazione```
+
 ## gLib
 
 gLib è una Libreria di classi PHP compatibili con la versione 8.3 o superiore che fornisce una serie di servizi completi di amministrazione interna, modulata da pagine apposite in formula "*standard*". 
